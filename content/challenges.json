@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "language": "javascript",
+  "items": [
+    {
+      "id": "welcome-candle",
+      "title": "Light the Welcome Candle",
+      "topic": "variables",
+      "story": "Zyla needs a name tag for the first candle.",
+      "prompt": "Create a variable `candleName` with the value \"Welcome\".",
+      "starterCode": "// TODO: set candleName\n",
+      "hints": ["Use `const`."],
+      "tests": ["candleName === \"Welcome\""],
+      "solution": "const candleName = \"Welcome\";\n"
+    },
+    {
+      "id": "brightness-check",
+      "title": "Brightness Check",
+      "topic": "conditions",
+      "story": "The candle glows only if its brightness is high enough.",
+      "prompt": "If `brightness` is 5 or more, set `isLit` to `true`, else `false`.",
+      "starterCode": "let isLit = false;\n",
+      "hints": ["Use `if` / `else`."],
+      "tests": ["brightness = 7; isLit === true", "brightness = 3; isLit === false"],
+      "solution": "if (brightness >= 5) {\n  isLit = true;\n} else {\n  isLit = false;\n}\n"
+    },
+    {
+      "id": "spark-counter",
+      "title": "Spark Counter",
+      "topic": "loops",
+      "story": "Count sparks that appear around the wick.",
+      "prompt": "Add up numbers 1–3 and store in `sparkTotal`.",
+      "starterCode": "let sparkTotal = 0;\n",
+      "hints": ["Use a `for` loop."],
+      "tests": ["sparkTotal === 6"],
+      "solution": "for (let i = 1; i <= 3; i++) {\n  sparkTotal += i;\n}\n"
+    },
+    {
+      "id": "warm-greeting",
+      "title": "Warm Greeting",
+      "topic": "functions",
+      "story": "The candle speaks when lit.",
+      "prompt": "Write `greet()` that returns \"Glow on!\".",
+      "starterCode": "// TODO\n",
+      "hints": ["Use `function`."],
+      "tests": ["greet() === \"Glow on!\""],
+      "solution": "function greet() {\n  return \"Glow on!\";\n}\n"
+    },
+    {
+      "id": "color-choices",
+      "title": "Color Choices",
+      "topic": "arrays",
+      "story": "Pick a color for the flame.",
+      "prompt": "Create `colors` array with \"blue\", \"pink\", \"gold\".",
+      "starterCode": "// TODO\n",
+      "hints": ["Use brackets `[]`."],
+      "tests": ["colors.length === 3"],
+      "solution": "const colors = [\"blue\", \"pink\", \"gold\"];\n"
+    },
+    {
+      "id": "candle-profile",
+      "title": "Candle Profile",
+      "topic": "objects",
+      "story": "Each candle has a profile.",
+      "prompt": "Make object `candle` with `name: \"Nova\"` and `power: 3`.",
+      "starterCode": "// TODO\n",
+      "hints": ["Use `{}` with key/value pairs."],
+      "tests": ["candle.name === \"Nova\"", "candle.power === 3"],
+      "solution": "const candle = { name: \"Nova\", power: 3 };\n"
+    },
+    {
+      "id": "tap-to-flicker",
+      "title": "Tap to Flicker",
+      "topic": "events",
+      "story": "Tapping a candle makes it flicker.",
+      "prompt": "On `tap`, increase `flickerCount` by 1.",
+      "starterCode": "let flickerCount = 0;\nfunction onTap() {\n  // TODO\n}\n",
+      "hints": ["Use `flickerCount += 1`."],
+      "tests": ["onTap(); flickerCount === 1"],
+      "solution": "function onTap() {\n  flickerCount += 1;\n}\n"
+    },
+    {
+      "id": "loop-of-flames",
+      "title": "Loop of Flames",
+      "topic": "loops-arrays",
+      "story": "Light each candle in a row.",
+      "prompt": "Set every item in `flames` to \"lit\".",
+      "starterCode": "const flames = [\"dim\", \"dim\", \"dim\"];\n",
+      "hints": ["Use a loop and index."],
+      "tests": ["flames[0] === \"lit\" && flames[1] === \"lit\" && flames[2] === \"lit\""],
+      "solution": "for (let i = 0; i < flames.length; i++) {\n  flames[i] = \"lit\";\n}\n"
+    },
+    {
+      "id": "power-boost",
+      "title": "Power Boost",
+      "topic": "functions-params",
+      "story": "A spell doubles candle power.",
+      "prompt": "Write `boost(power)` that returns `power * 2`.",
+      "starterCode": "// TODO\n",
+      "hints": ["Use `return`."],
+      "tests": ["boost(4) === 8"],
+      "solution": "function boost(power) {\n  return power * 2;\n}\n"
+    },
+    {
+      "id": "safe-path",
+      "title": "Safe Path",
+      "topic": "conditions-arrays",
+      "story": "Only safe tiles can be stepped on.",
+      "prompt": "If `tiles[0]` is \"safe\", set `canStep` to `true`.",
+      "starterCode": "let canStep = false;\n",
+      "hints": ["Check `tiles[0]`."],
+      "tests": ["tiles = [\"safe\"]; canStep === true"],
+      "solution": "if (tiles[0] === \"safe\") {\n  canStep = true;\n}\n"
+    }
+  ]
+}
